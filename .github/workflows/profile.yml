@@ -1,4 +1,4 @@
-name: Contribution skyline
+name: Profile cards
 
 on:
   schedule:
@@ -8,21 +8,23 @@ on:
 permissions:
   contents: write
 
+concurrency: profile
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+      - run: node assets/build.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-          SETTING_JSON: .github/profile-3d.json
+          USERNAME_GH: ${{ github.repository_owner }}
       - name: Commit & Push
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add profile-3d-contrib
-          if git commit -m "Update contribution skyline"; then
+          git add assets
+          if ! git diff --cached --quiet; then
+            git commit -m "Update profile cards"
             git push
           fi

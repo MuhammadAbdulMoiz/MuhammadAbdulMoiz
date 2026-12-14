@@ -1,33 +1,21 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-  <img src="assets/header-light.svg" width="100%" alt="Muhammad Abdul Moiz, CAD developer working in C++" />
-</picture>
-
-<br /><br />
+<img src="assets/room.svg" width="100%" alt="Pixel-art desk with a monitor scrolling my latest commits and a book on the shelf for each language" />
 
 I'm a **CAD developer** writing **C++**: geometry, modelling tools and the workflows engineers use to design real parts. After hours I build open-source tools for the hardware I use every day, and contribute to projects I rely on.
 
-<br />
+<img src="assets/about.svg" width="100%" alt="Muhammad Abdul Moiz, CAD developer writing C++" />
 
-### What I'm building
+<img src="assets/stats.svg" width="100%" alt="My commit, pull request, star and best streak counts" />
+
+<img src="assets/projects.svg" width="100%" alt="Projects" />
 
 <p>
-  <a href="https://github.com/MuhammadAbdulMoiz/samaat.io"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-samaat-dark.svg" /><img src="assets/card-samaat-light.svg" width="49%" alt="Samaat: one Windows app for Bluetooth earbuds from any brand" /></picture></a>
-  <a href="https://github.com/OpenMouse-Project/openmouse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-openmouse-dark.svg" /><img src="assets/card-openmouse-light.svg" width="49%" alt="OpenMouse: browser control panel for gaming mice over WebHID" /></picture></a>
-  <a href="https://github.com/ammarrmalik185/ProjectMX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-projectmx-dark.svg" /><img src="assets/card-projectmx-light.svg" width="49%" alt="ProjectMX: Windows project catalog with an Android companion" /></picture></a>
-  <a href="https://github.com/Aidoku-Community/sources"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aidoku-dark.svg" /><img src="assets/card-aidoku-light.svg" width="49%" alt="Aidoku: community manga sources written in Rust" /></picture></a>
+  <a href="https://github.com/MuhammadAbdulMoiz/samaat.io"><img src="assets/card-samaat.svg" width="49%" alt="Samaat: one Windows app for Bluetooth earbuds from any brand" /></a>
+  <a href="https://github.com/OpenMouse-Project/openmouse"><img src="assets/card-openmouse.svg" width="49%" alt="OpenMouse: browser control panel for gaming mice over WebHID" /></a>
+  <a href="https://github.com/ammarrmalik185/ProjectMX"><img src="assets/card-projectmx.svg" width="49%" alt="ProjectMX: Windows project catalog with an Android companion" /></a>
+  <a href="https://github.com/Aidoku-Community/sources"><img src="assets/card-aidoku.svg" width="49%" alt="Aidoku: community manga sources written in Rust" /></a>
 </p>
 
-<br />
-
-### Contribution skyline
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/skyline-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/skyline-light.svg" />
-  <img src="profile-3d-contrib/skyline-light.svg" width="100%" alt="3D skyline of my GitHub contributions" />
-</picture>
+<img src="assets/activity.svg" width="100%" alt="My contribution grid and streaks" />
 
 <br />
 
